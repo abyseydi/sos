@@ -16,6 +16,23 @@
 	<string>6.0</string>
 	<key>CFBundleName</key>
 	<string>sos</string>
+	<!-- Micro: indispensable pour capter la voix -->
+	<key>NSMicrophoneUsageDescription</key>
+	<string>Utilisé pour enregistrer votre SOS vocal.</string>
+	<!-- Speech Recognition: indispensable pour la transcription -->
+	<key>NSSpeechRecognitionUsageDescription</key>
+	<string>Utilisé pour comprendre votre message d'urgence.</string>
+	<!-- Localisation: pour joindre ta position à l'appel/SMS -->
+	<key>NSLocationWhenInUseUsageDescription</key>
+	<string>Utilisé pour joindre votre position aux secours.</string>
+	<key>NSLocationAlwaysAndWhenInUseUsageDescription</key>
+	<string>Utilisé pour partager votre position même en arrière-plan si nécessaire.</string>
+	<!-- (Optionnel) Autoriser canOpenURL pour tel:/sms: selon les versions iOS -->
+	<key>LSApplicationQueriesSchemes</key>
+	<array>
+	<string>tel</string>
+	<string>sms</string>
+	</array>
 	<key>CFBundlePackageType</key>
 	<string>APPL</string>
 	<key>CFBundleShortVersionString</key>
